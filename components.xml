@@ -1,0 +1,78 @@
+<Packages>
+    <ApplicationName>com.fincept.terminal</ApplicationName>
+    <ApplicationVersion>1.0.0</ApplicationVersion>
+    <Package>
+        <Name>Unspecified</Name>
+        <Title>Unspecified</Title>
+        <Description></Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>4.0.1</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2026-04-17</InstallDate>
+        <Size>2610167</Size>
+        <ForcedInstallation>true</ForcedInstallation>
+        <Virtual>true</Virtual>
+    </Package>
+    <Package>
+        <Name>com.fincept.terminal.core</Name>
+        <Title>Fincept Terminal</Title>
+        <Description>Core application executable and Qt runtime libraries</Description>
+        <SortingPriority>100</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>4.0.1</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2026-04-17</InstallDate>
+        <Size>27319312</Size>
+        <ForcedInstallation>true</ForcedInstallation>
+    </Package>
+    <Package>
+        <Name>com.fincept.terminal.scripts</Name>
+        <Title>Python Analytics Scripts</Title>
+        <Description>1300+ CFA-level Python analytics scripts (equity, derivatives, portfolio, quant)</Description>
+        <SortingPriority>50</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>4.0.1</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2026-04-17</InstallDate>
+        <Size>16690778</Size>
+        <Dependencies>com.fincept.terminal.core</Dependencies>
+        <Checkable>true</Checkable>
+    </Package>
+    <Package>
+        <Name>devel</Name>
+        <Title>devel</Title>
+        <Description></Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>4.0.1</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2026-04-17</InstallDate>
+        <Size>2092291</Size>
+        <Checkable>true</Checkable>
+    </Package>
+    <Package>
+        <Name>headers</Name>
+        <Title>headers</Title>
+        <Description></Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>4.0.1</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2026-04-17</InstallDate>
+        <Size>180912</Size>
+        <Checkable>true</Checkable>
+    </Package>
+    <Package>
+        <Name>license</Name>
+        <Title>license</Title>
+        <Description></Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>4.0.1</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2026-04-17</InstallDate>
+        <Size>52880</Size>
+        <Checkable>true</Checkable>
+    </Package>
+</Packages>

@@ -1,0 +1,8 @@
+# Large binaries
+*.so
+*.dylib
+*.dll
+*.exe
+*.dat
+*.ini
+installerResources/

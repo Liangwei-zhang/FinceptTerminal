@@ -1,0 +1,140 @@
+************************************* Invoked: Fri Apr 17 23:57:30 2026
+[0] Arguments: /home/nico/.openclaw/workspace-main/FinceptTerminal/FinceptTerminal_bin, --al, -c, install, --root, /home/nico/FinceptTerminal
+[0] Operations sanity check succeeded.
+[1] Using metadata cache from "/home/nico/.cache/qt-installer-framework/1cdcefc7-503e-3ea1-84c0-fafbcf2ac608"
+[1] Found 0 cached items.
+[1] Fetching latest update information...
+[1] Loading component scripts...
+[4] License "AGPL-3.0" accepted by user.
+[4] Loading component scripts...
+[5] Warning: QFont::setPixelSize: Pixel size <= 0 (-1)
+[5] Selected components without dependencies:
+com.fincept.terminal.core 
+Unspecified 
+devel 
+headers 
+license 
+Components that have resolved dependencies:
+com.fincept.terminal.scripts
+[5] Installation space required: "51.35 MB" Temporary space required: "0.00 bytes" Local repository size: "0.00 bytes"
+[7] Cache and install directories are on the same volume. Volume mount point: "/" Free space available: "837.06 GB"
+[7] Installation will use 46.68 MB of disk space.
+[7] backup  operation: Mkdir
+[7] 	- arguments: /home/nico/FinceptTerminal
+[7] Done
+[7] perform  operation: Mkdir
+[7] 	- arguments: /home/nico/FinceptTerminal
+[7] Done
+[7] Preparing the installation...
+[7] Install size: 6 components
+[13] Preparing to unpack components...
+[14] backup Unspecified concurrent operation: Extract
+[14] 	- arguments: installer://Unspecified/4.0.1bin.7z, /home/nico/FinceptTerminal
+[14] Started
+[14] backup com.fincept.terminal.core concurrent operation: Extract
+[14] 	- arguments: installer://com.fincept.terminal.core/4.0.1share.7z, /home/nico/FinceptTerminal
+[14] Started
+[14] backup Unspecified concurrent operation: Extract
+[14] 	- arguments: installer://Unspecified/4.0.1include.7z, /home/nico/FinceptTerminal
+[14] Started
+[14] backup com.fincept.terminal.scripts concurrent operation: Extract
+[14] 	- arguments: installer://com.fincept.terminal.scripts/4.0.1share.7z, /home/nico/FinceptTerminal
+[14] Started
+[14] backup devel concurrent operation: Extract
+[14] 	- arguments: installer://devel/4.0.1include.7z, /home/nico/FinceptTerminal
+[14] Started
+[14] backup devel concurrent operation: Extract
+[14] 	- arguments: installer://devel/4.0.1lib.7z, /home/nico/FinceptTerminal
+[14] Started
+[14] backup com.fincept.terminal.core concurrent operation: Extract
+[14] 	- arguments: installer://com.fincept.terminal.core/4.0.1bin.7z, /home/nico/FinceptTerminal
+[14] Started
+[14] backup Unspecified concurrent operation: Extract
+[14] 	- arguments: installer://Unspecified/4.0.1lib.7z, /home/nico/FinceptTerminal
+[14] Started
+[14] backup headers concurrent operation: Extract
+[14] 	- arguments: installer://headers/4.0.1include.7z, /home/nico/FinceptTerminal
+[14] Started
+[14] backup Unspecified concurrent operation: Extract
+[14] 	- arguments: installer://Unspecified/4.0.1share.7z, /home/nico/FinceptTerminal
+[14] Started
+[14] backup license concurrent operation: Extract
+[14] 	- arguments: installer://license/4.0.1share.7z, /home/nico/FinceptTerminal
+[14] Started
+[26] Unpacking components...
+[26] perform com.fincept.terminal.core concurrent operation: Extract
+[26] 	- arguments: installer://com.fincept.terminal.core/4.0.1bin.7z, /home/nico/FinceptTerminal
+[26] Started
+[26] perform com.fincept.terminal.scripts concurrent operation: Extract
+[26] 	- arguments: installer://com.fincept.terminal.scripts/4.0.1share.7z, /home/nico/FinceptTerminal
+[26] Started
+[26] perform Unspecified concurrent operation: Extract
+[26] 	- arguments: installer://Unspecified/4.0.1lib.7z, /home/nico/FinceptTerminal
+[26] Started
+[26] perform Unspecified concurrent operation: Extract
+[26] 	- arguments: installer://Unspecified/4.0.1bin.7z, /home/nico/FinceptTerminal
+[26] Started
+[26] perform devel concurrent operation: Extract
+[26] 	- arguments: installer://devel/4.0.1lib.7z, /home/nico/FinceptTerminal
+[26] Started
+[26] perform license concurrent operation: Extract
+[26] 	- arguments: installer://license/4.0.1share.7z, /home/nico/FinceptTerminal
+[26] Started
+[26] perform Unspecified concurrent operation: Extract
+[26] 	- arguments: installer://Unspecified/4.0.1include.7z, /home/nico/FinceptTerminal
+[26] Started
+[26] perform headers concurrent operation: Extract
+[26] 	- arguments: installer://headers/4.0.1include.7z, /home/nico/FinceptTerminal
+[26] Started
+[26] perform com.fincept.terminal.core concurrent operation: Extract
+[26] 	- arguments: installer://com.fincept.terminal.core/4.0.1share.7z, /home/nico/FinceptTerminal
+[26] Started
+[26] perform devel concurrent operation: Extract
+[26] 	- arguments: installer://devel/4.0.1include.7z, /home/nico/FinceptTerminal
+[26] Started
+[26] perform Unspecified concurrent operation: Extract
+[26] 	- arguments: installer://Unspecified/4.0.1share.7z, /home/nico/FinceptTerminal
+[26] Started
+[317] Installing component Fincept Terminal
+[317] backup com.fincept.terminal.core operation: CreateDesktopEntry
+[317] 	- arguments: /home/nico/.local/share/applications/fincept-terminal.desktop, Version=1.0
+Type=Application
+Name=Fincept Terminal
+GenericName=Financial Intelligence Terminal
+Comment=Professional financial data terminal with AI analytics
+Exec=/home/nico/FinceptTerminal/bin/FinceptTerminal %U
+Icon=/home/nico/FinceptTerminal/share/icons/hicolor/256x256/apps/fincept-terminal.png
+Terminal=false
+StartupWMClass=FinceptTerminal
+StartupNotify=true
+Categories=Finance;Office;Science;
+Keywords=finance;trading;stocks;crypto;portfolio;AI;analytics;markets;
+
+[318] Done
+[318] perform com.fincept.terminal.core operation: CreateDesktopEntry
+[318] 	- arguments: /home/nico/.local/share/applications/fincept-terminal.desktop, Version=1.0
+Type=Application
+Name=Fincept Terminal
+GenericName=Financial Intelligence Terminal
+Comment=Professional financial data terminal with AI analytics
+Exec=/home/nico/FinceptTerminal/bin/FinceptTerminal %U
+Icon=/home/nico/FinceptTerminal/share/icons/hicolor/256x256/apps/fincept-terminal.png
+Terminal=false
+StartupWMClass=FinceptTerminal
+StartupNotify=true
+Categories=Finance;Office;Science;
+Keywords=finance;trading;stocks;crypto;portfolio;AI;analytics;markets;
+
+[318] Done
+[318] backup com.fincept.terminal.core operation: License
+[318] 	- arguments:
+[318] Done
+[318] perform com.fincept.terminal.core operation: License
+[318] 	- arguments:
+[319] Done
+[321] Writing maintenance tool: "/home/nico/FinceptTerminal/FinceptMaintenanceTool.new"
+[321] Writing maintenance tool.
+[425] Wrote permissions for maintenance tool.
+[446] Maintenance tool hard restart: false.
+[446] Installation finished!
+[446] Components installed successfully.
